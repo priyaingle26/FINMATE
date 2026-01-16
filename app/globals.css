@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  /* Finmate Theme Colors */
+  --finmate-primary: #2F6F5F;  /* Deep Sage Green */
+  --finmate-bg: #F4F1EC;       /* Soft Beige */
+  --finmate-accent: #D4A373;   /* Muted Amber */
+  --finmate-risk: #C75C5C;     /* Soft Red */
+  
+  --background: var(--finmate-bg);
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--finmate-primary);
+  --color-accent: var(--finmate-accent);
+  --color-risk: var(--finmate-risk);
+  
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Dark mode adjustments if needed, though Finmate specifies light/calm theme */
+    /* Keeping distinct dark mode for now but mapping to similar tones or pure dark */
+    --background: #1a1a1a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
